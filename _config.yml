@@ -264,7 +264,7 @@ imagemagick:
     - ".png"
     - ".tiff"
   output_formats:
-    webp: ""
+    webp: "-resize 800x"
 
 # -----------------------------------------------------------------------------
 # Optional Features
